@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con LUMÉ Fashion.">
+    <title>LUMÉ Fashion | Contacto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top-ribbon">♡ Nueva colección disponible · Envíos a toda República Dominicana ♡</div>
+<header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+        <a class="logo" href="index.html">LUMÉ<span>.</span></a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a class="active" href="contact.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-hero contact-hero">
+        <div class="container"><p class="eyebrow">HABLEMOS</p><h1>¿Tienes algo<br><em>en mente?</em></h1></div>
+    </section>
+
+    <section class="section container contact-grid">
+        <div class="contact-info">
+            <p class="eyebrow">CONTACTO</p>
+            <h2>Estamos para ayudarte.</h2>
+            <p>¿Tienes dudas sobre una prenda, una talla o quieres conocer más sobre LUMÉ? Escríbenos y estaremos encantados de ayudarte.</p>
+            <div class="contact-detail"><strong>Correo</strong><span>hola@lumefashion.com</span></div>
+            <div class="contact-detail"><strong>Teléfono</strong><span>+1 809 000 0000</span></div>
+            <div class="contact-detail"><strong>Ubicación</strong><span>Barahona, República Dominicana</span></div>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+                <div class="form-group"><label for="nombre">Nombre *</label><input id="nombre" name="nombre" type="text" required minlength="2" autocomplete="given-name"><small class="error" id="nombre-error"></small></div>
+                <div class="form-group"><label for="apellido">Apellido *</label><input id="apellido" name="apellido" type="text" required minlength="2" autocomplete="family-name"><small class="error" id="apellido-error"></small></div>
+            </div>
+            <div class="form-group"><label for="email">Correo electrónico *</label><input id="email" name="email" type="email" required autocomplete="email"><small class="error" id="email-error"></small></div>
+            <div class="form-group"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" pattern="[0-9+\-\s()]{7,}" autocomplete="tel"><small class="error" id="telefono-error"></small></div>
+            <div class="form-group"><label for="motivo">Motivo *</label><select id="motivo" name="motivo" required><option value="">Selecciona una opción</option><option>Consulta sobre un producto</option><option>Guía de tallas</option><option>Disponibilidad</option><option>Colaboración</option><option>Otro</option></select><small class="error" id="motivo-error"></small></div>
+            <div class="form-group"><label for="mensaje">Mensaje *</label><textarea id="mensaje" name="mensaje" rows="5" required minlength="10"></textarea><small class="error" id="mensaje-error"></small></div>
+            <label class="checkbox-label"><input id="terminos" name="terminos" type="checkbox" required> <span>Acepto que LUMÉ utilice estos datos para responder mi solicitud. *</span></label>
+            <button class="btn btn-dark" type="submit">Enviar mensaje</button>
+            <p id="form-success" class="success-message" role="status"></p>
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div><a class="logo footer-logo" href="index.html">LUMÉ<span>.</span></a><p>Moda contemporánea para personas con estilo propio.</p></div>
+        <div><h3>Explora</h3><a href="about.html">Nosotros</a><a href="catalog.html">Catálogo</a><a href="contact.html">Contacto</a></div>
+        <div><h3>Contacto</h3><p>Barahona, República Dominicana</p><p>hola@lumefashion.com</p></div>
+    </div>
+    <div class="footer-bottom container"><span>© 2026 LUMÉ Fashion</span><span>Hecho con estilo.</span></div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
